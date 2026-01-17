@@ -1,0 +1,12 @@
+#include <iostream>
+#include <iomanip> // библиотека для манипуляций потоками ввода-вывода
+
+int main() {
+    int num;
+    std::cout << "Введите целое число: ";
+    std::cin >> num;
+
+    std::cout << "Число в шестнадцатеричной форме: " << std::hex << num << '\n';
+
+    return 0;
+}
